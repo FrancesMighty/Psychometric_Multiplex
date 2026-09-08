@@ -1,3 +1,6 @@
+# ArXiv	
+https://doi.org/10.48550/arXiv.2604.22744
+
 # Psychometric_Multiplex
 Multiplex Hypergraph Modeling of Higher Order Structures in Psychometric Networks
 
